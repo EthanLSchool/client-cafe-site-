@@ -51,17 +51,9 @@ img {
 header {
   background-color: var(--main-colour);
   padding: 15px 20px;
-  text-align: center;
+  text-align: left;
 }
 
-/* The logo is a link back to the Home page */
-.logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--light-text);
-  text-decoration: none;
-}
 
 .logo img {
   height: 90px;
